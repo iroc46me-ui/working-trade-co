@@ -189,6 +189,8 @@ a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}.na
     padding: 20px 12px;
     background-attachment: scroll;
     background-position: center top;
+    background-size: 100% auto;
+    background-repeat: repeat-y;
   }
 }
 
@@ -229,7 +231,8 @@ a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}.na
 /* Equipment product cards — mobile readability */
 @media (max-width: 768px) {
   .equipment-page .equipment-showcase .catalog-card {
-    background: rgba(15, 22, 29, 0.95);
+    padding: 16px;
+    background: rgba(15, 22, 29, 0.85);
     color: #f5f0e7;
   }
 
